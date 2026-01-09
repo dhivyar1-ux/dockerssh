@@ -1,0 +1,32 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "dockerSsh",
+    "buildTool": "maven",
+    "cacheProvider": "ehcache",
+    "clientFramework": "react",
+    "clientTestFrameworks": [],
+    "clientTheme": "none",
+    "creationTimestamp": 1767937892758,
+    "databaseType": "mongodb",
+    "devDatabaseType": null,
+    "enableHibernateCache": null,
+    "enableTranslation": false,
+    "entities": [],
+    "feignClient": null,
+    "jhipsterVersion": "8.11.0",
+    "jwtSecretKey": "YzlkOGY4Y2QzYTEwNzQ1Y2VlYzBlZGQ0NTg4ODhlMTA5MTEyMDIwMDNkMjIwMDhiZmVmZjQzNjBlYzc4ZmVhNWEzZWE2ZTEyMDQyYjk2Y2FlNGVkMzRiODc5OTNjNDdkNDVlMGVlYjE4NjMyNDc3YmQ3ZGMzMmYxYzg3Y2RhNDI=",
+    "microfrontend": null,
+    "microfrontends": [],
+    "nativeLanguage": "en",
+    "packageName": "com.mycompany.myapp",
+    "prodDatabaseType": null,
+    "reactive": false,
+    "serverPort": null,
+    "serviceDiscoveryType": null,
+    "syncUserWithIdp": null,
+    "testFrameworks": [],
+    "withAdminUi": false
+  }
+}
