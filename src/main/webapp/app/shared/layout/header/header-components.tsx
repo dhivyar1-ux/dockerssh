@@ -26,3 +26,12 @@ export const Home = () => (
     </NavLink>
   </NavItem>
 );
+
+export const SshMenu = () => (
+  <NavItem>
+    <NavLink tag={Link} to="/ssh-manager" className="d-flex align-items-center">
+      <FontAwesomeIcon icon="terminal" />
+      <span>Remote SSH</span>
+    </NavLink>
+  </NavItem>
+);

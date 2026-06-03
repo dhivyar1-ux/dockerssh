@@ -15,6 +15,7 @@ import PrivateRoute from 'app/shared/auth/private-route';
 import ErrorBoundaryRoutes from 'app/shared/error/error-boundary-routes';
 import PageNotFound from 'app/shared/error/page-not-found';
 import { AUTHORITIES } from 'app/config/constants';
+import { SshConnect } from 'app/modules/ssh/connect';
 
 const loading = <div>loading ...</div>;
 
@@ -67,6 +68,7 @@ const AppRoutes = () => {
           }
         />
         <Route path="*" element={<PageNotFound />} />
+        <Route path="ssh-manager" element={<SshConnect />} />
       </ErrorBoundaryRoutes>
     </div>
   );
